@@ -14,3 +14,31 @@ A study tracker desktop app with user login and a dashboard. It includes a study
 
 ![FocusFlow Dashboard](focusflow-dashboard.png)
 
+### FocusFlow: System Design Prototype (Figma)
+
+A study tracker UI design with a user side and an admin side, built and prototyped in Figma.
+
+#### User Side
+
+![Landing Page](user-landing.png)
+
+![Login](user-login.png)
+
+![Register](user-register.png)
+
+![Dashboard](user-dashboard.png)
+
+![Study Timer](user-study-timer.png)
+
+![Progress](user-progress.png)
+
+#### Admin Side
+
+![Admin Dashboard](admin-dashboard.png)
+
+![Manage Users](admin-manage-users.png)
+
+![Admin Reports](admin-reports.png)
+
+[View the interactive prototype](PASTE-FIGMA-LINK-HERE)
+
