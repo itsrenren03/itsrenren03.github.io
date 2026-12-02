@@ -40,5 +40,5 @@ A study tracker UI design with a user side and an admin side, built and prototyp
 
 ![Admin Reports](admin-reports.png)
 
-[View the interactive prototype](PASTE-FIGMA-LINK-HERE)
+[View the interactive prototype]([PASTE-FIGMA-LINK-HERE](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1))
 
