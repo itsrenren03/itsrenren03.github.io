@@ -1,3 +1,7 @@
+# Renalyn Ogatis
+
+BSIT Student, 2nd Year
+
 ## Achievements
 
 ![Certificate of Recognition as Designer](best-in-design.jpg.jpg)
@@ -6,7 +10,7 @@
 
 ## Projects
 
-### FocusFlow (Java GUI)
+### FocusFlow: Java Desktop App
 
 A study tracker desktop app with user login and a dashboard. It includes a study timer (start, reset, finish), a form for adding study sessions, and a table of saved sessions that can be edited or deleted.
 
@@ -40,5 +44,4 @@ A study tracker UI design with a user side and an admin side, built and prototyp
 
 ![Admin Reports](admin-reports.png)
 
-[View the interactive prototype]([PASTE-FIGMA-LINK-HERE](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1))
-
+[View the interactive prototype](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1)
