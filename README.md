@@ -46,6 +46,34 @@ A study tracker featuring user login and a dashboard that helps users manage stu
 |---|---|
 | ![FocusFlow Login](focusflow-login.png) | ![FocusFlow Dashboard](focusflow-dashboard.png) |
 
+
+### 3. FocusFlow: Web-Based Study Tracker
+*PHP and MySQL Web Application | BSIT 2-A | Team Project*
+
+FocusFlow is a web-based system that helps students plan, time, and track their studying. It includes a study timer, daily task checklist, session history, progress charts, study streaks, and reminders. A separate admin side allows managing users and viewing study reports.
+
+**Team:** Renalyn Ogatis, Jeremy Ruales, Rj Sagang
+**Adviser:** Welquim Panogaling
+
+**Tools Used:** PHP 8 · MySQL · HTML · CSS · JavaScript · PHPMailer · XAMPP · phpMyAdmin · VS Code
+
+#### Student Side
+
+![Student Dashboard](web-dashboard.png)
+
+![Study Timer](web-timer.png)
+
+![Progress](web-progress.png)
+
+![Reminders](web-reminders.png)
+
+#### Admin Side
+
+![Admin Dashboard](web-admin-dashboard.png)
+
+![Manage Users](web-admin-users.png)
+
+![Reports](web-admin-reports.png)
 ---
 
 ## Achievement
