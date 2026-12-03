@@ -2,21 +2,46 @@
 
 BSIT Student, 2nd Year
 
-## Achievements
-
-![Certificate of Recognition as Designer](best-in-design.jpg.jpg)
-
-*Certificate of Recognition as Designer, CPSU Moises Padilla Campus, April 6, 2026. Awarded for outstanding visual presentation, layout, and overall design of our Mini Store System (GUI with MySQL).*
-
 ## Projects
 
-### FocusFlow: Java Desktop App
+### Mini Store System: Java Console App (1st Year, 1st Semester)
 
-A study tracker desktop app with user login and a dashboard. It includes a study timer (start, reset, finish), a form for adding study sessions, and a table of saved sessions that can be edited or deleted.
+A console-based store system written in Java. It was my first full program, built to practice Java fundamentals.
+
+Features:
+- Accepts the store name and cashier name
+- Lets the user choose from three products and enter a quantity
+- Shows the running total while adding items
+- Applies a 10% discount when the total is PHP 100 or more
+- Adds 12% VAT after the discount
+- Checks the payment, computes the change, and prints a receipt
+
+Source code: [MiniStoreSystem.java](MiniStoreSystem.java)
+
+**How to run:**
+1. Open the file above and click the **Download raw file** button.
+2. Open a terminal in the folder where it was saved.
+3. Type `java MiniStoreSystem.java` (requires JDK 11 or newer).
+
+### FocusFlow: Java Desktop App (1st Year, 2nd Semester)
+
+A study tracker desktop app with user login and a dashboard. It includes a study timer (start, reset, finish), a form for adding study sessions, and a table of saved sessions that can be edited or deleted. This project received the Best in Design recognition.
 
 ![FocusFlow Login](focusflow-login.png)
 
 ![FocusFlow Dashboard](focusflow-dashboard.png)
+
+## Achievements
+
+![Certificate of Recognition as Designer](best-in-design.jpg.jpg)
+
+*Certificate of Recognition as Designer, CPSU Moises Padilla Campus, April 6, 2026. Awarded for outstanding visual presentation, layout, and overall design of our FocusFlow project.*
+
+## Designs
+
+### Front Page Design (Canva)
+
+![Canva Front Page Design](canva-front-page.png)
 
 ### FocusFlow: System Design Prototype (Figma)
 
