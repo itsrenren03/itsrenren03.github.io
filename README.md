@@ -1,79 +1,92 @@
-# Renalyn Ogatis
+# Renalyn M. Ogatis
 
-BSIT Student, 2nd Year
+**2nd year,Bachelor of Science in Information Technology**
+
+## About Me
+
+I am a BSIT student with an interest in Java programming and user interface design. This portfolio presents my academic projects, designs, and achievements.
+
+**Skills:** Java · UI Design · Figma · Canva
+
+---
 
 ## Projects
 
-### Mini Store System: Java Console App (1st Year, 1st Semester)
+### 1. Mini Store System
+*Java Console Application | 1st Year, 1st Semester*
 
-A console-based store system written in Java. It was my first full program, built to practice Java fundamentals.
+A console-based store system and my first complete Java program, developed to strengthen my programming fundamentals.
 
-Features:
-- Accepts the store name and cashier name
-- Lets the user choose from three products and enter a quantity
-- Shows the running total while adding items
-- Applies a 10% discount when the total is PHP 100 or more
-- Adds 12% VAT after the discount
-- Checks the payment, computes the change, and prints a receipt
+**Key Features**
+- Records the store and cashier names
+- Allows users to select from three products and specify quantities
+- Displays a running total
+- Applies a 10% discount to purchases of PHP 100 or more
+- Calculates 12% VAT after the discount
+- Validates payment, computes change, and generates a receipt
 
-Source code: [MiniStoreSystem.java](MiniStoreSystem.java)
+**Source Code:** [MiniStoreSystem.java](MiniStoreSystem.java)
 
-**How to run:**
-1. Open the file above and click the **Download raw file** button.
-2. Open a terminal in the folder where it was saved.
-3. Type `java MiniStoreSystem.java` (requires JDK 11 or newer).
+**How to Run**
+1. Open the source code file and click **Download raw file**.
+2. Open a terminal in the folder containing the file.
+3. Run `java MiniStoreSystem.java` (requires JDK 11 or newer).
 
-### FocusFlow: Java Desktop App (1st Year, 2nd Semester)
+### 2. FocusFlow
+*Java Desktop Application | 1st Year, 2nd Semester*
 
-A study tracker desktop app with user login and a dashboard. It includes a study timer (start, reset, finish), a form for adding study sessions, and a table of saved sessions that can be edited or deleted. This project received the Best in Design recognition.
+A study tracker featuring user login and a dashboard that helps users manage study sessions.
 
-![FocusFlow Login](focusflow-login.png)
+**Key Features**
+- Study timer with start, reset, and finish controls
+- Form for adding study sessions
+- Table for viewing, editing, and deleting saved sessions
 
-![FocusFlow Dashboard](focusflow-dashboard.png)
+| Login | Dashboard |
+|---|---|
+| ![FocusFlow Login](focusflow-login.png) | ![FocusFlow Dashboard](focusflow-dashboard.png) |
 
-## Achievements
+---
+
+## Achievement
+
+### Certificate of Recognition: Best in Design
+*CPSU Moises Padilla Campus | April 6, 2026*
+
+Awarded for the outstanding visual presentation, layout, and overall design of our FocusFlow project.
 
 ![Certificate of Recognition as Designer](best-in-design.jpg.jpg)
 
-*Certificate of Recognition as Designer, CPSU Moises Padilla Campus, April 6, 2026. Awarded for outstanding visual presentation, layout, and overall design of our FocusFlow project.*
+---
 
-## Designs
+## Design Work
 
-### FocusFlow: Front Page Design (Canva, 2nd Year, 1st Semester)
+### FocusFlow Landing Page
+*Canva | 2nd Year, 1st Semester*
 
-![FocusFlow Front Page](canva-front-page.png)
+A landing page design that presents FocusFlow as a tool for managing study sessions, tracking progress, and building better study habits. It includes an app preview and highlights the Study Timer, Progress Tracker, and Smart Reminders.
 
-A landing page design for FocusFlow, an app concept that helps students manage study sessions, track progress, and build better study habits.
+![FocusFlow Landing Page](canva-front-page.png)
 
-**Highlights:**
-- Navigation bar with a Download App button
-- Headline: "Stay Focused. Study Smarter."
-- Mobile app preview showing the daily plan, progress, and study streak
-- Feature cards for Study Timer, Progress Tracker, and Smart Reminders
-### FocusFlow: System Design Prototype (Figma)
+### FocusFlow UI Prototype
+*Figma*
 
-A study tracker UI design with a user side and an admin side, built and prototyped in Figma.
+An interactive study tracker prototype with separate user and admin interfaces.
 
-#### User Side
+**[View Interactive Prototype](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1)**
 
-![Landing Page](user-landing.png)
+#### User Interface
 
-![Login](user-login.png)
+| Landing Page | Login | Register |
+|---|---|---|
+| ![Landing Page](user-landing.png) | ![Login](user-login.png) | ![Register](user-register.png) |
 
-![Register](user-register.png)
+| Dashboard | Study Timer | Progress |
+|---|---|---|
+| ![Dashboard](user-dashboard.png) | ![Study Timer](user-study-timer.png) | ![Progress](user-progress.png) |
 
-![Dashboard](user-dashboard.png)
+#### Admin Interface
 
-![Study Timer](user-study-timer.png)
-
-![Progress](user-progress.png)
-
-#### Admin Side
-
-![Admin Dashboard](admin-dashboard.png)
-
-![Manage Users](admin-manage-users.png)
-
-![Admin Reports](admin-reports.png)
-
-[View the interactive prototype](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1)
+| Dashboard | Manage Users | Reports |
+|---|---|---|
+| ![Admin Dashboard](admin-dashboard.png) | ![Manage Users](admin-manage-users.png) | ![Admin Reports](admin-reports.png) |
