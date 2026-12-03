@@ -1,12 +1,14 @@
 # Renalyn M. Ogatis
 
-**2nd year,Bachelor of Science in Information Technology**
+**Bachelor of Science in Information Technology | 2nd Year**
 
 ## About Me
 
-I am a BSIT student with an interest in Java programming and user interface design. This portfolio presents my academic projects, designs, and achievements.
+I am a second-year BSIT student with an interest in software development and user interface design. This portfolio presents my academic projects, design work, and achievements.
 
-**Skills:** Java · UI Design · Figma · Canva
+**Programming:** Java · PHP · Python · HTML · CSS · JavaScript  
+**Frameworks and Databases:** Django · MySQL · PostgreSQL  
+**Design:** UI Design · Figma · Canva
 
 ---
 
@@ -43,37 +45,38 @@ A study tracker featuring user login and a dashboard that helps users manage stu
 - Table for viewing, editing, and deleting saved sessions
 
 | Login | Dashboard |
-|---|---|
-| ![FocusFlow Login](focusflow-login.png) | ![FocusFlow Dashboard](focusflow-dashboard.png) |
-
+|:---:|:---:|
+| <img src="focusflow-login.png" alt="FocusFlow Login" width="400"> | <img src="focusflow-dashboard.png" alt="FocusFlow Dashboard" width="400"> |
 
 ### 3. FocusFlow: Web-Based Study Tracker
 *PHP and MySQL Web Application | BSIT 2-A | Team Project*
 
-FocusFlow is a web-based system that helps students plan, time, and track their studying. It includes a study timer, daily task checklist, session history, progress charts, study streaks, and reminders. A separate admin side allows managing users and viewing study reports.
+A web-based system that helps students plan, time, and track their studying, with a separate admin side for managing users and reviewing study reports.
 
-**Team:** Renalyn Ogatis, Jeremy Ruales, Rj Sagang
-**Adviser:** Welquim Panogaling
+**Key Features**
+- Study timer and daily task checklist
+- Session history, progress charts, and study streaks
+- Study reminders
+- User management and study reports for administrators
 
+**Team:** Renalyn Ogatis, Jeremy Ruales, Rj Sagang  
+**Adviser:** Welquim Panogaling  
 **Tools Used:** PHP 8 · MySQL · HTML · CSS · JavaScript · PHPMailer · XAMPP · phpMyAdmin · VS Code
 
 #### Student Side
 
-![Student Dashboard](web-dashboard.png)
-
-![Study Timer](web-timer.png)
-
-![Progress](web-progress.png)
-
-![Reminders](web-reminders.png)
+| Dashboard | Study Timer |
+|:---:|:---:|
+| <img src="web-dashboard.png" alt="Student Dashboard" width="400"> | <img src="web-timer.png" alt="Study Timer" width="400"> |
+| **Progress** | **Reminders** |
+| <img src="web-progress.png" alt="Progress" width="400"> | <img src="web-reminders.png" alt="Reminders" width="400"> |
 
 #### Admin Side
 
-![Admin Dashboard](web-admin-dashboard.png)
+| Dashboard | Manage Users | Reports |
+|:---:|:---:|:---:|
+| <img src="web-admin-dashboard.png" alt="Admin Dashboard" width="260"> | <img src="web-admin-users.png" alt="Manage Users" width="260"> | <img src="web-admin-reports.png" alt="Reports" width="260"> |
 
-![Manage Users](web-admin-users.png)
-
-![Reports](web-admin-reports.png)
 ---
 
 ## Achievement
@@ -83,7 +86,7 @@ FocusFlow is a web-based system that helps students plan, time, and track their 
 
 Awarded for the outstanding visual presentation, layout, and overall design of our FocusFlow project.
 
-![Certificate of Recognition as Designer](best-in-design.jpg.jpg)
+<img src="best-in-design.jpg.jpg" alt="Certificate of Recognition as Designer" width="500">
 
 ---
 
@@ -94,7 +97,7 @@ Awarded for the outstanding visual presentation, layout, and overall design of o
 
 A landing page design that presents FocusFlow as a tool for managing study sessions, tracking progress, and building better study habits. It includes an app preview and highlights the Study Timer, Progress Tracker, and Smart Reminders.
 
-![FocusFlow Landing Page](canva-front-page.png)
+<img src="canva-front-page.png" alt="FocusFlow Landing Page" width="700">
 
 ### FocusFlow UI Prototype
 *Figma*
@@ -106,15 +109,13 @@ An interactive study tracker prototype with separate user and admin interfaces.
 #### User Interface
 
 | Landing Page | Login | Register |
-|---|---|---|
+|:---:|:---:|:---:|
 | ![Landing Page](user-landing.png) | ![Login](user-login.png) | ![Register](user-register.png) |
-
-| Dashboard | Study Timer | Progress |
-|---|---|---|
+| **Dashboard** | **Study Timer** | **Progress** |
 | ![Dashboard](user-dashboard.png) | ![Study Timer](user-study-timer.png) | ![Progress](user-progress.png) |
 
 #### Admin Interface
 
 | Dashboard | Manage Users | Reports |
-|---|---|---|
+|:---:|:---:|:---:|
 | ![Admin Dashboard](admin-dashboard.png) | ![Manage Users](admin-manage-users.png) | ![Admin Reports](admin-reports.png) |
