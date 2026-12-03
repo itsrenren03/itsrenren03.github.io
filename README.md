@@ -39,10 +39,17 @@ A study tracker desktop app with user login and a dashboard. It includes a study
 
 ## Designs
 
-### Front Page Design (Canva)
+### FocusFlow: Front Page Design (Canva, 2nd Year, 1st Semester)
 
-![Canva Front Page Design](canva-front-page.png)
+![FocusFlow Front Page](canva-front-page.png)
 
+A landing page design for FocusFlow, an app concept that helps students manage study sessions, track progress, and build better study habits.
+
+**Highlights:**
+- Navigation bar with a Download App button
+- Headline: "Stay Focused. Study Smarter."
+- Mobile app preview showing the daily plan, progress, and study streak
+- Feature cards for Study Timer, Progress Tracker, and Smart Reminders
 ### FocusFlow: System Design Prototype (Figma)
 
 A study tracker UI design with a user side and an admin side, built and prototyped in Figma.
