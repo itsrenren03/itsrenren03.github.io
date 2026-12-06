@@ -93,6 +93,19 @@ Awarded for the outstanding visual presentation, layout, and overall design of o
 
 ---
 
+## Certifications
+
+### HTML Essentials
+*Cisco Networking Academy | DICT-ITU DTC Initiative | July 30, 2026*
+
+Completed a 30-hour course on the fundamentals of HTML for creating structured and interactive web pages.
+
+**Instructor:** Gerald Silen
+
+<img src="html-essentials-certificate.png" alt="HTML Essentials Certificate" width="500">
+
+**[Verify Certificate](https://www.netacad.com/certificates?issuanceId=5472a67f-8423-4510-8b0b-66b4f3755abf)**
+
 ## Design Work
 
 ### FocusFlow Landing Page
