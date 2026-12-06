@@ -31,12 +31,12 @@ A console-based store system and my first complete Java program, developed to st
 - Calculates 12% VAT after the discount
 - Validates payment, computes change, and generates a receipt
 
-**Source Code:** [MiniStoreSystem.java](MiniStoreSystem.java)
+**Source Code:** [MiniStoreSystem2.java](MiniStoreSystem2.java)
 
 **How to Run**
 1. Open the source code file and click **Download raw file**.
 2. Open a terminal in the folder containing the file.
-3. Run `java MiniStoreSystem.java` (requires JDK 11 or newer).
+3. Run `java MiniStoreSystem2.java` (requires JDK 11 or newer).
 
 ### 2. FocusFlow
 *Java Desktop Application | 1st Year, 2nd Semester*
