@@ -2,12 +2,13 @@
 
 **Bachelor of Science in Information Technology | 2nd Year**
 
-## Contact
+📧 [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
 
-📧 **Email:** [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
+---
+
 ## About Me
 
-I am a second-year BSIT student with an interest in software development and user interface design. This portfolio presents my academic projects, design work, and achievements.
+I am a second-year BSIT student with an interest in software development and user interface design. This portfolio presents my academic projects, design work, achievements, and certifications.
 
 **Programming:** Java · PHP · Python · HTML · CSS · JavaScript  
 **Frameworks and Databases:** Django · MySQL · PostgreSQL  
@@ -106,6 +107,8 @@ Completed a 30-hour course on the fundamentals of HTML for creating structured a
 
 **[Verify Certificate](https://www.netacad.com/certificates?issuanceId=5472a67f-8423-4510-8b0b-66b4f3755abf)**
 
+---
+
 ## Design Work
 
 ### FocusFlow Landing Page
@@ -135,3 +138,9 @@ An interactive study tracker prototype with separate user and admin interfaces.
 | Dashboard | Manage Users | Reports |
 |:---:|:---:|:---:|
 | ![Admin Dashboard](admin-dashboard.png) | ![Manage Users](admin-manage-users.png) | ![Admin Reports](admin-reports.png) |
+
+---
+
+## Contact
+
+📧 **Email:** [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
