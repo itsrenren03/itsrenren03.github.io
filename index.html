@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Renalyn Ogatis | BSIT Portfolio</title>
+<meta name="description" content="Portfolio of Renalyn M. Ogatis, a 2nd year BSIT student: Java and web projects, UI design, and certifications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Sora:wght@600;700;800&display=swap">
+<style>
+:root{
+  --bg:#F5F8FC; --surface:#FFFFFF; --ink:#0F1B3D; --muted:#52627E; --line:#DCE4F0;
+  --brand:#2F5BFF; --brand-ink:#FFFFFF; --soft:#E7EEFF; --sun:#FFC83D; --ok:#0B7F72;
+  --font-display:"Sora","Trebuchet MS",system-ui,sans-serif;
+  --font-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --radius:16px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1220; --surface:#131D31; --ink:#E8EEF9; --muted:#9DADC6; --line:#25344F;
+    --brand:#8CA4FF; --brand-ink:#0B1220; --soft:#1A2848; --sun:#FFD25E; --ok:#4FD3C0; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1220; --surface:#131D31; --ink:#E8EEF9; --muted:#9DADC6; --line:#25344F;
+  --brand:#8CA4FF; --brand-ink:#0B1220; --soft:#1A2848; --sun:#FFD25E; --ok:#4FD3C0; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.65}
+a{color:var(--brand)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.skip{position:absolute;left:-999px;top:8px;background:var(--brand);color:var(--brand-ink);padding:8px 12px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.logo{font-family:var(--font-display);font-weight:700;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo span{color:var(--brand)}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+.links a:hover{background:var(--soft);color:var(--ink)}
+.theme{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 12px;cursor:pointer;flex:none}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+/* hero */
+.hero{padding:64px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);gap:40px;align-items:center}
+.over{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(2.2rem,6vw,3.7rem);font-weight:800;letter-spacing:-.02em;margin:10px 0 16px}
+.hero h1 mark{background:linear-gradient(transparent 62%,var(--sun) 62%);color:inherit;padding:0 .08em}
+.lead{font-size:1.12rem;color:var(--muted);max-width:34em}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:600;text-decoration:none;padding:.75rem 1.2rem;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.primary{background:var(--brand);color:var(--brand-ink);border-color:transparent}
+.btn:hover{transform:translateY(-1px)}
+.timer{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 18px 40px -24px rgba(15,27,61,.35)}
+.timer .over{display:block;margin-bottom:6px}
+.clock{font-family:var(--font-mono);font-size:clamp(2.2rem,7vw,3rem);font-weight:500;letter-spacing:.02em}
+.timer .row{display:flex;gap:10px;margin-top:14px}
+.timer .btn{padding:.55rem 1rem;font-size:.9rem}
+.timer small{display:block;margin-top:14px;color:var(--muted);font-size:.84rem}
+/* sections */
+section{padding:56px 0}
+.head{margin-bottom:28px;display:flex;flex-direction:column;gap:8px}
+.head h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700}
+.head p{color:var(--muted);max-width:40em}
+section[id]{scroll-margin-top:70px}
+.about{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.skills{display:grid;gap:18px}
+.skills h3{font-size:.8rem;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500;margin-bottom:8px}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:.85rem;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--ink);font-weight:500}
+/* projects */
+.project{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+.project+.project{margin-top:22px}
+.project header{display:flex;flex-direction:column;gap:6px}
+.project h3{font-size:clamp(1.25rem,3vw,1.6rem)}
+.meta{color:var(--muted);font-size:.92rem}
+.badge{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:.74rem;padding:3px 10px;border-radius:999px;background:var(--sun);color:#3A2A00;font-weight:500;align-self:flex-start}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.cols h4{margin:0 0 8px;font-size:.8rem;font-family:var(--font-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.feats{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:4px}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:.95rem}
+.facts dt{color:var(--muted)} .facts dd{margin:0}
+.sub{font-family:var(--font-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:6px 0 -6px}
+.shots{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.shots.two{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.shots figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.shots figcaption{font-size:.82rem;color:var(--muted)}
+.shot{all:unset;display:block;cursor:zoom-in;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.shot:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.shot img{width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--bg)}
+.shot.auto img{aspect-ratio:auto;object-fit:contain}
+.shot.missing{cursor:default;display:grid;place-items:center;min-height:140px;padding:12px;border-style:dashed;color:var(--muted);font-size:.8rem;text-align:center;font-family:var(--font-mono)}
+.shot.missing img{display:none}
+pre.term{margin:0;background:#0F1B3D;color:#D7E3FF;border-radius:12px;padding:16px;overflow-x:auto;font-family:var(--font-mono);font-size:.82rem;line-height:1.6}
+pre.term b{color:#FFC83D;font-weight:500}
+.steps{margin:0;padding-left:1.1rem;display:flex;flex-direction:column;gap:4px}
+code{font-family:var(--font-mono);font-size:.88em;background:var(--soft);padding:1px 6px;border-radius:6px}
+.row2{display:flex;gap:12px;flex-wrap:wrap}
+/* design + certs */
+.band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.two-up{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px}
+.item{display:flex;flex-direction:column;gap:12px}
+.item h3{font-size:1.2rem}
+.contact{text-align:left}
+.contact a.big{font-family:var(--font-display);font-size:clamp(1.3rem,4vw,2rem);font-weight:700;word-break:break-all}
+footer{padding:28px 0 48px;color:var(--muted);font-size:.88rem;border-top:1px solid var(--line)}
+/* lightbox */
+dialog{border:none;padding:0;background:transparent;max-width:96vw;max-height:96vh;color:#fff}
+dialog::backdrop{background:rgba(5,10,24,.82)}
+dialog figure{margin:0;display:flex;flex-direction:column;gap:10px;align-items:center}
+dialog img{max-width:94vw;max-height:84vh;object-fit:contain;background:#fff;border-radius:8px}
+dialog button{font:inherit;position:absolute;top:8px;right:8px;background:#fff;color:#0F1B3D;border:none;border-radius:999px;padding:8px 14px;cursor:pointer;font-weight:600}
+@media (max-width:820px){
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .hero{padding-top:36px}
+  .logo span.full{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="logo" href="#top">R<span>.</span><span class="full">&nbsp;Ogatis</span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#design">Design</a><a href="#recognition">Recognition</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" id="theme" type="button">Dark mode</button>
+</div></header>
+<main id="main">
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="over">BSIT &middot; 2nd Year</span>
+    <h1>Renalyn M. <mark>Ogatis</mark></h1>
+    <p class="lead">I build Java and web applications and design the interfaces people use. This portfolio collects my projects, design work, achievements, and certifications.</p>
+    <div class="cta"><a class="btn primary" href="#projects">View projects</a><a class="btn" href="mailto:rogatis188@gmail.com">Email me</a></div>
+  </div>
+  <div class="timer" aria-label="Study timer demo">
+    <span class="over">FocusFlow &middot; study timer</span>
+    <div class="clock" id="clock" role="timer" aria-live="off">00:00:00</div>
+    <div class="row"><button class="btn primary" id="go" type="button">Start</button><button class="btn" id="reset" type="button">Reset</button></div>
+    <small>A tiny taste of the app I built. Press Start.</small>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <div class="head"><span class="over">About</span><h2>Software development and interface design</h2>
+  <p>I am a second-year BSIT student with an interest in software development and user interface design. My projects range from a first console program in Java to a team-built web system with an admin side.</p></div>
+  <div class="skills">
+    <div><h3>Programming</h3><ul class="chips"><li>Java</li><li>PHP</li><li>Python</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+    <div><h3>Frameworks and databases</h3><ul class="chips"><li>Django</li><li>MySQL</li><li>PostgreSQL</li></ul></div>
+    <div><h3>Design</h3><ul class="chips"><li>UI design</li><li>Figma</li><li>Canva</li></ul></div>
+  </div>
+</div></section>
+
+<section id="projects" class="band"><div class="wrap">
+  <div class="head"><span class="over">Projects</span><h2>What I have built</h2><p>Newest first. Click any screenshot to enlarge it.</p></div>
+
+  <article class="project">
+    <header>
+      <h3>FocusFlow Web: Study Tracker</h3>
+      <span class="meta">PHP and MySQL web application &middot; BSIT 2-A &middot; Team project</span>
+    </header>
+    <p>A web-based system that helps students plan, time, and track their studying, with a separate admin side for managing users and reviewing study reports.</p>
+    <div class="cols">
+      <div><h4>Key features</h4><ul class="feats"><li>Study timer and daily task checklist</li><li>Session history, progress charts, and study streaks</li><li>Study reminders</li><li>User management and study reports for administrators</li></ul></div>
+      <div><h4>Project details</h4>
+        <!-- To credit teammates and your adviser, add lines such as: <dt>Team</dt><dd>Name, Name, Name</dd> (ask them first) -->
+        <dl class="facts"><dt>Role</dt><dd>Team member</dd><dt>Team</dt><dd>3 students</dd><dt>Tools</dt><dd>PHP 8, MySQL, HTML, CSS, JavaScript, PHPMailer, XAMPP, phpMyAdmin, VS Code</dd></dl>
+      </div>
+    </div>
+    <div class="sub">Student side</div><div class="shots two"><figure><button class="shot " type="button" data-src="web-dashboard.png" data-alt="FocusFlow Web student dashboard" aria-label="Enlarge image: FocusFlow Web student dashboard"><img src="web-dashboard.png" alt="FocusFlow Web student dashboard" loading="lazy"></button><figcaption>Dashboard</figcaption></figure><figure><button class="shot " type="button" data-src="web-timer.png" data-alt="FocusFlow Web study timer" aria-label="Enlarge image: FocusFlow Web study timer"><img src="web-timer.png" alt="FocusFlow Web study timer" loading="lazy"></button><figcaption>Study timer</figcaption></figure><figure><button class="shot " type="button" data-src="web-progress.png" data-alt="FocusFlow Web progress page" aria-label="Enlarge image: FocusFlow Web progress page"><img src="web-progress.png" alt="FocusFlow Web progress page" loading="lazy"></button><figcaption>Progress</figcaption></figure><figure><button class="shot " type="button" data-src="web-reminders.png" data-alt="FocusFlow Web reminders page" aria-label="Enlarge image: FocusFlow Web reminders page"><img src="web-reminders.png" alt="FocusFlow Web reminders page" loading="lazy"></button><figcaption>Reminders</figcaption></figure></div>
+    <div class="sub">Admin side</div><div class="shots "><figure><button class="shot " type="button" data-src="web-admin-dashboard.png" data-alt="FocusFlow Web admin dashboard" aria-label="Enlarge image: FocusFlow Web admin dashboard"><img src="web-admin-dashboard.png" alt="FocusFlow Web admin dashboard" loading="lazy"></button><figcaption>Admin dashboard</figcaption></figure><figure><button class="shot " type="button" data-src="web-admin-users.png" data-alt="FocusFlow Web manage users" aria-label="Enlarge image: FocusFlow Web manage users"><img src="web-admin-users.png" alt="FocusFlow Web manage users" loading="lazy"></button><figcaption>Manage users</figcaption></figure><figure><button class="shot " type="button" data-src="web-admin-reports.png" data-alt="FocusFlow Web study reports" aria-label="Enlarge image: FocusFlow Web study reports"><img src="web-admin-reports.png" alt="FocusFlow Web study reports" loading="lazy"></button><figcaption>Reports</figcaption></figure></div>
+  </article>
+
+  <article class="project">
+    <header>
+      <span class="badge">Best in Design award</span>
+      <h3>FocusFlow Desktop: Java Study Tracker</h3>
+      <span class="meta">Java desktop application &middot; 1st Year, 2nd Semester</span>
+    </header>
+    <p>A study tracker with user login and a dashboard that helps users manage study sessions.</p>
+    <div><h4 class="sub" style="margin:0 0 8px">Key features</h4><ul class="feats"><li>Study timer with start, reset, and finish controls</li><li>Form for adding study sessions</li><li>Table for viewing, editing, and deleting saved sessions</li></ul></div>
+    <div class="shots two"><figure><button class="shot " type="button" data-src="focusflow-login.png" data-alt="FocusFlow Desktop login screen" aria-label="Enlarge image: FocusFlow Desktop login screen"><img src="focusflow-login.png" alt="FocusFlow Desktop login screen" loading="lazy"></button><figcaption>Login</figcaption></figure><figure><button class="shot " type="button" data-src="focusflow-dashboard.png" data-alt="FocusFlow Desktop dashboard" aria-label="Enlarge image: FocusFlow Desktop dashboard"><img src="focusflow-dashboard.png" alt="FocusFlow Desktop dashboard" loading="lazy"></button><figcaption>Dashboard</figcaption></figure></div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h3>Mini Store System</h3>
+      <span class="meta">Java console application &middot; 1st Year, 1st Semester</span>
+    </header>
+    <p>A console-based store system and my first complete Java program, developed to strengthen my programming fundamentals.</p>
+    <div class="cols">
+      <div><h4>Key features</h4><ul class="feats"><li>Records the store and cashier names</li><li>Lets users pick from three products and set quantities</li><li>Displays a running total</li><li>Applies a 10% discount to purchases of PHP 100 or more</li><li>Calculates 12% VAT after the discount</li><li>Validates payment, computes change, and prints a receipt</li></ul></div>
+      <div><h4>The menu</h4>
+<pre class="term" aria-label="Menu printed by the program">Available Products:
+---------------------------
+[1] Softdrinks-PHP 25
+[2] Chips-PHP 15
+[3] Cup Noodles-PHP 30
+[4] Exit and Pay
+---------------------------
+<b>Choose Product(1-4):</b></pre></div>
+    </div>
+    <div><h4 class="sub" style="margin:0 0 8px">How to run</h4>
+      <ol class="steps"><li>Open <a href="MiniStoreSystem2.java">MiniStoreSystem2.java</a> and download the raw file.</li><li>Open a terminal in the folder that contains it.</li><li>Run <code>java MiniStoreSystem2.java</code> (needs JDK 11 or newer).</li></ol></div>
+    <div class="row2"><a class="btn" href="MiniStoreSystem2.java">View source code</a></div>
+  </article>
+</div></section>
+
+<section id="design"><div class="wrap">
+  <div class="head"><span class="over">Design work</span><h2>Interfaces and layouts</h2><p>Canva and Figma work for the FocusFlow study tracker.</p></div>
+  <div class="two-up">
+    <div class="item"><h3>FocusFlow landing page</h3><span class="meta">Canva &middot; 2nd Year, 1st Semester</span>
+      <p>A landing page design that presents FocusFlow as a tool for managing study sessions, tracking progress, and building better study habits. It includes an app preview and highlights the Study Timer, Progress Tracker, and Smart Reminders.</p>
+      <button class="shot auto" type="button" data-src="canva-front-page.png" data-alt="FocusFlow landing page designed in Canva" aria-label="Enlarge image: FocusFlow landing page designed in Canva"><img src="canva-front-page.png" alt="FocusFlow landing page designed in Canva" loading="lazy"></button>
+    </div>
+    <div class="item"><h3>FocusFlow UI prototype</h3><span class="meta">Figma &middot; interactive</span>
+      <p>An interactive study tracker prototype with separate user and admin interfaces. Open it and click through the screens.</p>
+      <div class="row2"><a class="btn primary" href="https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&amp;t=OvOKhll3fxqAC8gu-1" target="_blank" rel="noopener">View interactive prototype</a></div>
+    </div>
+  </div>
+  <div class="sub" style="margin-top:34px">User interface</div>
+  <div class="shots "><figure><button class="shot " type="button" data-src="user-landing.png" data-alt="Figma design: landing page" aria-label="Enlarge image: Figma design: landing page"><img src="user-landing.png" alt="Figma design: landing page" loading="lazy"></button><figcaption>Landing page</figcaption></figure><figure><button class="shot " type="button" data-src="user-login.png" data-alt="Figma design: login" aria-label="Enlarge image: Figma design: login"><img src="user-login.png" alt="Figma design: login" loading="lazy"></button><figcaption>Login</figcaption></figure><figure><button class="shot " type="button" data-src="user-register.png" data-alt="Figma design: register" aria-label="Enlarge image: Figma design: register"><img src="user-register.png" alt="Figma design: register" loading="lazy"></button><figcaption>Register</figcaption></figure><figure><button class="shot " type="button" data-src="user-dashboard.png" data-alt="Figma design: dashboard" aria-label="Enlarge image: Figma design: dashboard"><img src="user-dashboard.png" alt="Figma design: dashboard" loading="lazy"></button><figcaption>Dashboard</figcaption></figure><figure><button class="shot " type="button" data-src="user-study-timer.png" data-alt="Figma design: study timer" aria-label="Enlarge image: Figma design: study timer"><img src="user-study-timer.png" alt="Figma design: study timer" loading="lazy"></button><figcaption>Study timer</figcaption></figure><figure><button class="shot " type="button" data-src="user-progress.png" data-alt="Figma design: progress" aria-label="Enlarge image: Figma design: progress"><img src="user-progress.png" alt="Figma design: progress" loading="lazy"></button><figcaption>Progress</figcaption></figure></div>
+  <div class="sub" style="margin-top:26px">Admin interface</div>
+  <div class="shots "><figure><button class="shot " type="button" data-src="admin-dashboard.png" data-alt="Figma design: admin dashboard" aria-label="Enlarge image: Figma design: admin dashboard"><img src="admin-dashboard.png" alt="Figma design: admin dashboard" loading="lazy"></button><figcaption>Admin dashboard</figcaption></figure><figure><button class="shot " type="button" data-src="admin-manage-users.png" data-alt="Figma design: manage users" aria-label="Enlarge image: Figma design: manage users"><img src="admin-manage-users.png" alt="Figma design: manage users" loading="lazy"></button><figcaption>Manage users</figcaption></figure><figure><button class="shot " type="button" data-src="admin-reports.png" data-alt="Figma design: admin reports" aria-label="Enlarge image: Figma design: admin reports"><img src="admin-reports.png" alt="Figma design: admin reports" loading="lazy"></button><figcaption>Reports</figcaption></figure></div>
+</div></section>
+
+<section id="recognition" class="band"><div class="wrap">
+  <div class="head"><span class="over">Recognition</span><h2>Achievement and certification</h2></div>
+  <div class="two-up">
+    <div class="item"><h3>Certificate of Recognition: Best in Design</h3><span class="meta">CPSU Moises Padilla Campus &middot; April 6, 2026</span>
+      <p>Awarded for the outstanding visual presentation, layout, and overall design of our FocusFlow project.</p>
+      <button class="shot auto" type="button" data-src="best-in-design.jpg.jpg" data-alt="Certificate of Recognition as Designer" aria-label="Enlarge image: Certificate of Recognition as Designer"><img src="best-in-design.jpg.jpg" alt="Certificate of Recognition as Designer" loading="lazy"></button>
+    </div>
+    <div class="item"><h3>HTML Essentials</h3><span class="meta">Cisco Networking Academy &middot; DICT-ITU DTC Initiative &middot; July 30, 2026</span>
+      <p>Completed a 30-hour course on the fundamentals of HTML for creating structured and interactive web pages.</p>
+      <button class="shot auto" type="button" data-src="html-essentials-certificate.png" data-alt="HTML Essentials certificate" aria-label="Enlarge image: HTML Essentials certificate"><img src="html-essentials-certificate.png" alt="HTML Essentials certificate" loading="lazy"></button>
+      <div class="row2"><a class="btn" href="https://www.netacad.com/certificates?issuanceId=5472a67f-8423-4510-8b0b-66b4f3755abf" target="_blank" rel="noopener">Verify certificate</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="head"><span class="over">Contact</span><h2>Let&rsquo;s talk</h2><p>Open to feedback, collaboration, and learning opportunities.</p></div>
+  <a class="big" href="mailto:rogatis188@gmail.com">rogatis188@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="wrap">&copy; 2026 Renalyn M. Ogatis. Built with HTML and CSS.</div></footer>
+<dialog id="lb" aria-label="Enlarged image"><figure><img alt=""><figcaption class="over" style="color:#fff"></figcaption></figure><button type="button">Close</button></dialog>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")root.setAttribute("data-theme",t)}catch(e){}
+  var btn=document.getElementById("theme");
+  function isDark(){var a=root.getAttribute("data-theme");return a?a==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches}
+  function label(){btn.textContent=isDark()?"Light mode":"Dark mode"}
+  label();
+  btn.addEventListener("click",function(){
+    var next=isDark()?"light":"dark";root.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next)}catch(e){}
+    label();
+  });
+  /* missing images show their file name, so you know what to upload */
+  function mark(img){var b=img.closest(".shot");if(b&&!b.classList.contains("missing")){b.classList.add("missing");b.setAttribute("data-miss","1");b.insertAdjacentText("afterbegin","Missing image: "+img.getAttribute("src"))}}
+  document.addEventListener("error",function(e){if(e.target&&e.target.tagName==="IMG")mark(e.target)},true);
+  document.querySelectorAll(".shot img").forEach(function(i){if(i.complete&&i.naturalWidth===0)mark(i)});
+  /* lightbox */
+  var dlg=document.getElementById("lb"),lbImg=dlg.querySelector("img"),lbCap=dlg.querySelector("figcaption"),last=null;
+  document.addEventListener("click",function(e){
+    var s=e.target.closest(".shot");
+    if(s&&!s.getAttribute("data-miss")){last=s;lbImg.src=s.getAttribute("data-src");lbImg.alt=s.getAttribute("data-alt");lbCap.textContent=s.getAttribute("data-alt");dlg.showModal()}
+    else if(e.target===dlg)dlg.close();
+  });
+  dlg.querySelector("button").addEventListener("click",function(){dlg.close()});
+  dlg.addEventListener("close",function(){if(last)last.focus()});
+  /* study timer */
+  var clock=document.getElementById("clock"),go=document.getElementById("go"),rs=document.getElementById("reset"),sec=0,iv=null;
+  function pad(n){return (n<10?"0":"")+n}
+  function show(){clock.textContent=pad(Math.floor(sec/3600))+":"+pad(Math.floor(sec/60)%60)+":"+pad(sec%60)}
+  go.addEventListener("click",function(){
+    if(iv){clearInterval(iv);iv=null;go.textContent="Resume"}
+    else{iv=setInterval(function(){sec++;show()},1000);go.textContent="Pause"}
+  });
+  rs.addEventListener("click",function(){clearInterval(iv);iv=null;sec=0;show();go.textContent="Start"});
+})();
+</script>
+</body>
+</html>
