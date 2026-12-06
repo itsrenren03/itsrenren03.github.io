@@ -4,8 +4,7 @@
 
 ## Contact
 
-📧 **Email:** [rogatis188@gmail.com](rogatis188@gmail.com)
-
+📧 **Email:** [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
 ## About Me
 
 I am a second-year BSIT student with an interest in software development and user interface design. This portfolio presents my academic projects, design work, and achievements.
