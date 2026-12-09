@@ -1,81 +1,75 @@
-
-
 # Renalyn M. Ogatis
 
-**BSIT 2nd Year &nbsp;·&nbsp; Software Development &nbsp;·&nbsp; UI Design**
+**Bachelor of Science in Information Technology, 2nd Year**
+Software Development and User Interface Design
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-itsrenren03.github.io-8CA4FF?style=flat-square&labelColor=0B1220)](https://itsrenren03.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-itsrenren03-8CA4FF?style=flat-square&logo=github&logoColor=white&labelColor=0B1220)](https://github.com/itsrenren03)
-[![Email](https://img.shields.io/badge/Email-rogatis188@gmail.com-8CA4FF?style=flat-square&logo=gmail&logoColor=white&labelColor=0B1220)](mailto:rogatis188@gmail.com)
-
-</div>
+[Portfolio Website](https://itsrenren03.github.io) | [GitHub](https://github.com/itsrenren03) | [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
 
 ---
 
-> I build Java and web applications and design the interfaces people use.
-> See the full portfolio with screenshots at **[itsrenren03.github.io](https://itsrenren03.github.io)**.
+## Summary
 
-## Tech Stack
+Second-year BSIT student with hands-on experience building Java desktop and console applications and a team-developed PHP and MySQL web system. I also design interfaces in Figma and Canva. My work on FocusFlow received a Best in Design recognition.
 
-| | |
+A complete portfolio with screenshots is available at [itsrenren03.github.io](https://itsrenren03.github.io).
+
+## Technical Skills
+
+| Area | Tools |
 | :-- | :-- |
-| **Languages** | ![Java](https://img.shields.io/badge/Java-8CA4FF?style=flat-square&logo=openjdk&logoColor=0B1220) ![PHP](https://img.shields.io/badge/PHP-8CA4FF?style=flat-square&logo=php&logoColor=0B1220) ![Python](https://img.shields.io/badge/Python-8CA4FF?style=flat-square&logo=python&logoColor=0B1220) ![HTML](https://img.shields.io/badge/HTML-8CA4FF?style=flat-square&logo=html5&logoColor=0B1220) ![CSS](https://img.shields.io/badge/CSS-8CA4FF?style=flat-square&logo=css3&logoColor=0B1220) ![JavaScript](https://img.shields.io/badge/JavaScript-8CA4FF?style=flat-square&logo=javascript&logoColor=0B1220) |
-| **Frameworks and Databases** | ![Django](https://img.shields.io/badge/Django-FFD25E?style=flat-square&logo=django&logoColor=0B1220) ![MySQL](https://img.shields.io/badge/MySQL-FFD25E?style=flat-square&logo=mysql&logoColor=0B1220) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-FFD25E?style=flat-square&logo=postgresql&logoColor=0B1220) |
-| **Design** | ![Figma](https://img.shields.io/badge/Figma-4FD3C0?style=flat-square&logo=figma&logoColor=0B1220) ![Canva](https://img.shields.io/badge/Canva-4FD3C0?style=flat-square&logo=canva&logoColor=0B1220) |
+| Programming | Java, PHP, Python, HTML, CSS, JavaScript |
+| Frameworks and Databases | Django, MySQL, PostgreSQL |
+| Design | UI Design, Figma, Canva |
+| Development Tools | VS Code, XAMPP, phpMyAdmin, Git and GitHub |
 
-## Featured Work
+## Projects
 
 ### FocusFlow Web: Study Tracker
-*PHP and MySQL · Team project · BSIT 2-A*
+PHP, MySQL, HTML, CSS, JavaScript, PHPMailer | Team project, BSIT 2-A
 
-A web system for planning, timing, and tracking study sessions, with a separate admin side for managing users and reviewing reports.
+A web-based system that helps students plan, time, and track their studying, with a separate admin side for managing users and reviewing study reports.
 
-- Study timer, daily task checklist, and reminders
+- Study timer and daily task checklist
 - Session history, progress charts, and study streaks
-- Admin tools for user management and study reports
+- Study reminders
+- User management and study reports for administrators
 
-[View screenshots →](https://itsrenren03.github.io/#projects)
+[View screenshots](https://itsrenren03.github.io/#projects)
 
-### FocusFlow Desktop &nbsp;`Best in Design`
-*Java GUI · 1st Year, 2nd Semester*
+### FocusFlow Desktop
+Java (GUI) | 1st Year, 2nd Semester | Recognized for Best in Design
 
-A desktop study tracker with login, a study timer, and a table for adding, editing, and deleting sessions.
+A study tracker with user login and a dashboard for managing study sessions.
 
-[View screenshots →](https://itsrenren03.github.io/#projects)
+- Study timer with start, reset, and finish controls
+- Form for adding study sessions
+- Table for viewing, editing, and deleting saved sessions
+
+[View screenshots](https://itsrenren03.github.io/#projects)
 
 ### Mini Store System
-*Java console · 1st Year, 1st Semester*
+Java (console) | 1st Year, 1st Semester
 
-My first complete Java program: product selection, 10% discount, 12% VAT, payment validation, change, and a printed receipt.
+A console-based store system and my first complete Java program.
 
-[View source →](MiniStoreSystem2.java)
+- Product selection with quantities and a running total
+- 10% discount on purchases of PHP 100 or more, then 12% VAT
+- Payment validation, change computation, and receipt generation
 
----
+[View source code](MiniStoreSystem2.java)
 
-<details>
-<summary><b>Design work</b></summary>
+## Design Work
 
-<br>
+- **FocusFlow Landing Page** | Canva | [View](https://itsrenren03.github.io/#design)
+- **FocusFlow UI Prototype** (user and admin interfaces) | Figma | [Open interactive prototype](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1)
 
-- **FocusFlow Landing Page** (Canva): [see on portfolio](https://itsrenren03.github.io/#design)
-- **FocusFlow UI Prototype** (Figma, user and admin): [open interactive prototype](https://www.figma.com/proto/1N9KzFPLADRBuuTxxX1DKM/Renalyn-Ogatis---FocusFlow?node-id=0-1&t=OvOKhll3fxqAC8gu-1)
+## Recognition and Certifications
 
-</details>
+- **Certificate of Recognition: Best in Design**, CPSU Moises Padilla Campus, April 6, 2026
+- **HTML Essentials**, Cisco Networking Academy (DICT-ITU DTC Initiative), July 30, 2026, 30-hour course. [Verify certificate](https://www.netacad.com/certificates?issuanceId=5472a67f-8423-4510-8b0b-66b4f3755abf)
 
-<details>
-<summary><b>Achievements and certifications</b></summary>
+## Contact
 
-<br>
-
-- **Certificate of Recognition: Best in Design**. CPSU Moises Padilla Campus, April 6, 2026
-- **HTML Essentials**. Cisco Networking Academy, DICT-ITU DTC Initiative, July 30, 2026 · [Verify](https://www.netacad.com/certificates?issuanceId=5472a67f-8423-4510-8b0b-66b4f3755abf)
-
-</details>
-
----
-
-<div align="center">
-
-[Portfolio](https://itsrenren03.github.io) &nbsp;·&nbsp; [GitHub](https://github.com/itsrenren03) &nbsp;·&nbsp; [Email](mailto:rogatis188@gmail.com)
-
-</div>
+- Email: [rogatis188@gmail.com](mailto:rogatis188@gmail.com)
+- GitHub: [github.com/itsrenren03](https://github.com/itsrenren03)
+- Portfolio: [itsrenren03.github.io](https://itsrenren03.github.io)
